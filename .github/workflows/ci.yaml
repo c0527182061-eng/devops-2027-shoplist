@@ -28,7 +28,7 @@ jobs:
       - name:  Chart - helm lint
         run: helm lint helm/shoplist
 
-    build:
+  build:
     needs: test                                
     runs-on: ubuntu-latest
     strategy:
