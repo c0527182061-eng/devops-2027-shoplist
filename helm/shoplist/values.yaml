@@ -30,7 +30,7 @@ stats:
 
 frontend:
   replicas: 1
-  nodePort: 30080
+  nodePort: 30082
   image:
     repository: shoplist-frontend
     tag: local
